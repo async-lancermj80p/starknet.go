@@ -166,6 +166,18 @@ type FunctionABIEntry struct {
 	Outputs []TypedParameter `json:"outputs"`
 }
 
+func (s *StructABIEntry) IsType() ABIType {
+	return s.Type
+}
+
+func (e *EventABIEntry) IsType() ABIType {
+	return e.Type
+}
+
+func (f *FunctionABIEntry) IsType() ABIType {
+	return f.Type
+}
+
 type TypedParameter struct {
 	// The parameter's name
 	Name string `json:"name"`
