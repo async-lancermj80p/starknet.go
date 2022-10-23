@@ -32,12 +32,16 @@
                 "type": "felt"
             },
             {
-                "name": "public_key",
+                "name": "selector",
                 "type": "felt"
             },
             {
-                "name": "plugin",
+                "name": "calldata_len",
                 "type": "felt"
+            },
+            {
+                "name": "calldata",
+                "type": "felt*"
             }
         ],
         "name": "constructor",
