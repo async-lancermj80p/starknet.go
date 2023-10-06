@@ -1,12 +1,11 @@
-name: rpc
+name: (All branches) Auto CI - all tests
 
 on:
   push:
     branches:
       - '**'
-  pull_request:
-    branches:
-      - 'main' 
+    tags-ignore:
+      - '**'
 
 jobs:
   build:
