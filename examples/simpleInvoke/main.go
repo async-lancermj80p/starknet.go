@@ -52,6 +52,7 @@ func main() {
 	fmt.Println("Established connection with the client")
 
 	// Here we are setting the maxFee
+
 	maxfee, err := utils.HexToFelt("0x9184e72a000")
 	if err != nil {
 		panic(err.Error())
